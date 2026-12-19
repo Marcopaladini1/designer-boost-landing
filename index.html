@@ -79,37 +79,18 @@
   </div>
 
   <p class="hero__eyebrow">
-    Entre para fila de espera.
-  </p>
+  Comunidade VIP Designer Boost
+</p>
 
-        <form id="waitlist" class="waitlist-form" action="https://script.google.com/macros/s/AKfycbxFq1p6l8n8nI630WmD-eb2RwiMAFBSWU45CzodGbs1gbqe8OWRBcOJZM6n5r185sz0Aw/exec" method="post" target="google-sheet-iframe">
-  <input type="hidden" name="origem" value="Landing Page Designer Boost" />
-  <div class="waitlist-form__fields" aria-label="Formulário da fila de espera">
-    <label class="field field--name">
-      <span class="field__label">Nome</span>
-      <input class="field__input" type="text" name="nome" placeholder="Seu nome" autocomplete="name" required />
-    </label>
+<a class="final-cta-button hero__offer" href="#oferta">
+  <span>Quero garantir meu acesso</span>
 
-    <label class="field">
-      <span class="field__label">E-mail</span>
-      <input class="field__input" type="email" name="email" placeholder="seuemail@email.com" autocomplete="email" required />
-    </label>
-
-    <label class="field">
-      <span class="field__label">Telefone</span>
-      <input class="field__input" type="tel" name="telefone" placeholder="(00) 00000-0000" autocomplete="tel" required />
-    </label>
-
-    <button class="submit-button" type="submit" aria-label="Garantir minha vaga">
-      <span class="submit-button__text">Garantir minha vaga</span>
-      <span class="submit-button__icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" focusable="false">
-          <path d="M5 12h12.2m0 0-5.1-5.1M17.2 12l-5.1 5.1" />
-        </svg>
-      </span>
-    </button>
-  </div>
-</form>
+  <span class="final-cta-button__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" focusable="false">
+      <path d="M5 12h12.2m0 0-5.1-5.1M17.2 12l-5.1 5.1" />
+    </svg>
+  </span>
+</a>
             </div>
         </section>
 
@@ -350,7 +331,7 @@
               mesmo com pouco tempo e estrutura.
             </p>
 
-            <a class="ia-proof-content__cta" href="#waitlist">
+            <a class="ia-proof-content__cta" href="#oferta">
               <span>Quero entrar</span>
 
               <span class="ia-proof-content__cta-icon" aria-hidden="true">
@@ -592,7 +573,7 @@
           e produzir materiais com mais eficiência.
         </p>
 
-        <a href="#waitlist" class="audience-card__cta">
+        <a href="#oferta" class="audience-card__cta">
           Quero participar
           <span aria-hidden="true">→</span>
         </a>
@@ -620,7 +601,7 @@
           o tempo todo.
         </p>
 
-        <a href="#waitlist" class="audience-card__cta">
+        <a href="#oferta" class="audience-card__cta">
           Quero participar
           <span aria-hidden="true">→</span>
         </a>
@@ -646,7 +627,7 @@
           e aumentar sua capacidade de produção com I.A.
         </p>
 
-        <a href="#waitlist" class="audience-card__cta">
+        <a href="#oferta" class="audience-card__cta">
           Quero participar
           <span aria-hidden="true">→</span>
         </a>
@@ -672,7 +653,7 @@
           direção visual e eficiência na execução.
         </p>
 
-        <a href="#waitlist" class="audience-card__cta">
+        <a href="#oferta" class="audience-card__cta">
           Quero participar
           <span aria-hidden="true">→</span>
         </a>
@@ -1223,46 +1204,97 @@ aria-label="Abrir material da galeria"
 </section>
 
 
+<!-- =========================================================
+     WORKSHOPS
+     ========================================================= -->
 
+<section
+  class="extras-section"
+  aria-label="Workshops da comunidade"
+>
 
+    <div class="extras-section__header">
 
-<section class="extras-section" aria-label="Conteúdos extras da Comunidade VIP">
-  <div class="extras-section__inner">
+    <span class="extras-section__eyebrow">
+      CONTEÚDO EXTRA
+    </span>
 
-    <div class="extras-feature">
+    <h2 class="extras-section__title">
+      Workshops para continuar evoluindo além do conteúdo principal.
+    </h2>
 
-      <div class="extras-section__header">
-        <span class="extras-section__eyebrow">
-          CONTEÚDO EXTRA
-        </span>
+    <p class="extras-section__description">
+      Aulas e encontros gravados sobre situações reais do mercado criativo:
+      processos seletivos, Photoshop, carreira, rotina profissional e outros
+      assuntos que complementam sua evolução.
+    </p>
 
-        <h2 class="extras-section__title">
-          Workshops para continuar evoluindo além do conteúdo principal.
-        </h2>
-
-        <p class="extras-section__description">
-          Aulas e encontros gravados sobre situações reais do mercado criativo:
-          processos seletivos, Photoshop, carreira, rotina profissional e outros
-          assuntos que complementam sua evolução.
-        </p>
-
-        <div class="extras-section__meta">
-          <span>WORKSHOPS ONLINE</span>
-          <span>CONTEÚDOS ESPECIAIS</span>
-        </div>
-      </div>
-
-
-      <div class="extras-section__media">
-  <img
-    src="./assets/workshop-online.jpg"
-    alt="Workshop online para profissionais criativos"
-  />
-</div>
-
+    <div class="extras-section__meta">
+      <span>WORKSHOPS ONLINE</span>
+      <span>CONTEÚDOS ESPECIAIS</span>
     </div>
 
   </div>
+
+  <div
+    class="extras-feature"
+    role="radiogroup"
+    aria-label="Temas dos workshops"
+  >
+
+    <!-- WORKSHOP 01 -->
+
+    <input
+      type="radio"
+      name="workshop"
+      id="ws1"
+      checked
+    />
+
+    <label for="ws1" data-num="01">
+      Processo seletivo
+    </label>
+
+    <div class="workshop-cover" aria-hidden="true">
+      Processo seletivo
+    </div>
+
+
+    <!-- WORKSHOP 02 -->
+
+    <input
+      type="radio"
+      name="workshop"
+      id="ws2"
+    />
+
+    <label for="ws2" data-num="02">
+      Motion com IA + After Effects
+    </label>
+
+    <div class="workshop-cover" aria-hidden="true">
+      Motion com IA + After Effects
+    </div>
+
+
+    <!-- WORKSHOP 03 -->
+
+    <input
+      type="radio"
+      name="workshop"
+      id="ws3"
+    />
+
+    <label for="ws3" data-num="03">
+      Como criar telas de aplicativos com I.A + Figma
+    </label>
+
+    <div class="workshop-cover" aria-hidden="true">
+      Como criar telas de aplicativos com I.A + Figma
+    </div>
+
+  </div>
+
 </section>
 
 <!-- BENEFÍCIOS / DIFERENCIAIS -->
@@ -1303,7 +1335,7 @@ aria-label="Abrir material da galeria"
 
       <a
         class="benefits-section__cta"
-        href="#waitlist"
+        href="#oferta"
       >
         <span>Quero fazer parte</span>
 
@@ -1449,78 +1481,190 @@ aria-label="Abrir material da galeria"
   </div>
 </section>
 
-<!-- PROVA SOCIAL -->
+<!-- =========================================================
+     PROVA SOCIAL + SEÇÃO DE VENDAS
+     ========================================================= -->
 
-<section class="proof-section" aria-label="Comunidade em crescimento">
-  <div class="proof-section__inner">
+<section
+  class="final-cta-section"
+  id="oferta"
+  aria-labelledby="offer-heading"
+>
 
-    <div class="proof-section__content">
-      <span class="proof-section__eyebrow">COMUNIDADE EM CRESCIMENTO</span>
+  <!-- CABEÇALHO -->
 
-      <h2 class="proof-section__title">
-        Evoluir é muito mais fácil quando você não está sozinho.
-      </h2>
+  <div class="offer-intro">
 
-      <p class="proof-section__description">
-        Designers, criadores e profissionais de diferentes áreas
-        já estão se conectando a essa jornada.
-      </p>
-    </div>
+    <h2
+      class="offer-intro__title"
+      id="offer-heading"
+    >
+      Evoluir é muito mais fácil quando
+      você não está sozinho.
+    </h2>
 
-    <div class="proof-section__metric">
+    <!-- PROVA SOCIAL -->
 
-      <div class="proof-avatars" aria-hidden="true">
+    <div class="offer-social">
+
+      <div class="offer-social__avatars" aria-hidden="true">
+
         <img src="./assets/modelo1.png" alt="" />
         <img src="./assets/modelo2.png" alt="" />
         <img src="./assets/modelo3.png" alt="" />
+
       </div>
 
-      <strong id="communityCounter" data-target="100">100+</strong>
+      <div class="offer-social__content">
 
-      <span>
-        pessoas já entraram na fila de espera da comunidade.
-      </span>
+        <div class="offer-social__stars" aria-hidden="true">
+          ★★★★★
+        </div>
+
+        <p class="offer-social__text">
+
+          <strong
+            id="communityCounter"
+            data-target="100"
+          >100+</strong>
+
+          pessoas na lista de espera
+
+        </p>
+
+      </div>
 
     </div>
 
   </div>
-</section>
 
-<!-- CTA FINAL -->
+  <!-- CARD DE PAGAMENTO -->
 
-<section class="final-cta-section" aria-label="Entrar para a fila de espera">
-  <div class="final-cta-section__inner">
+  <div class="offer-card">
 
-    <div class="final-cta-section__copy">
+    <!-- FAIXA SUPERIOR -->
 
-      <h2>
-        Você não precisa dominar todas as ferramentas. Precisa aprender a utilizá-las com propósito.
+    <div class="offer-card__ribbon">
+      OFERTA DE LANÇAMENTO
+    </div>
+
+    <div class="offer-card__body">
+
+      <!-- IDENTIDADE -->
+
+      <img
+        class="offer-card__logo"
+        src="./assets/icone-curso.png"
+        alt=""
+        loading="lazy"
+      />
+
+      <h2 id="offer-title">
+        Designer Boost <strong>VIP</strong>
       </h2>
 
-      <p>
-        Seja para evoluir como designer ou ganhar mais autonomia nas demandas de marketing, a Designer Boost VIP foi criada para ajudar você a transformar IA em uma aliada do seu processo criativo.
+      <!-- BENEFÍCIOS -->
 
-Entre agora para a lista de espera e receba 50% de desconto no lançamento.
-      </p>
+      <ul class="offer-card__benefits">
+
+        <li>
+          Curso completo de IA aplicada ao design
+        </li>
+
+        <li>
+          Acesso ao grupo VIP da comunidade
+        </li>
+
+        <li>
+          Feedbacks diários sobre seus projetos
+        </li>
+
+        <li>
+          Conteúdos sobre design e mercado
+        </li>
+
+        <li>
+          Workshops exclusivos inclusos
+        </li>
+
+      </ul>
+
+      <!-- PREÇO -->
+
+      <div class="offer-card__pricing">
+
+        <p class="offer-card__before">
+          De <s>R$ 167,90</s> por
+        </p>
+
+        <p class="offer-card__price">
+          <span>R$</span> 97,90
+        </p>
+
+        <p class="offer-card__saving">
+          Economize R$ 70,00 à vista
+        </p>
+
+        <p class="offer-card__credit">
+          ou <strong>10x de R$ 11,77</strong>
+        </p>
+
+        <small>
+          Total com acréscimo: R$&nbsp;117,70
+        </small>
+
+      </div>
+
+      <!-- COMPRA -->
+
+      <div class="offer-card__checkout">
+
+        <p>
+          Garanta já o seu acesso!
+        </p>
+
+        <a
+          class="final-cta-button"
+          href="https://pay.kiwify.com.br/PdQgtbh"
+        >
+
+          <span>Comprar agora</span>
+
+          <span
+            class="final-cta-button__icon"
+            aria-hidden="true"
+          >
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M5 12h12.2m0 0-5.1-5.1M17.2 12l-5.1 5.1" />
+            </svg>
+          </span>
+
+        </a>
+
+      </div>
+
+      <!-- SEGURANÇA -->
+
+      <div class="offer-card__payment">
+
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          aria-hidden="true"
+        >
+          <rect x="5" y="10" width="14" height="11" rx="3"/>
+          <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/>
+        </svg>
+
+        Pagamento via Kiwify · Pix ou cartão
+
+      </div>
+
     </div>
+  </div>
 
-    <div class="final-cta-section__action">
-      <a class="final-cta-button" href="#waitlist">
-        <span>Entrar para a fila de espera</span>
-
-        <span class="final-cta-button__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" focusable="false">
-            <path d="M5 12h12.2m0 0-5.1-5.1M17.2 12l-5.1 5.1" />
-          </svg>
-        </span>
-      </a>
-
-      <small>
-        Preencha seus dados no formulário no início da página.
-      </small>
-    </div>
-
-    </div>
 </section>
 
 <!-- FAQ -->
@@ -1538,68 +1682,123 @@ Entre agora para a lista de espera e receba 50% de desconto no lançamento.
 
     <div class="faq-list">
 
-      <details class="faq-item" open>
-        <summary>
-          <span>O que é liberado no primeiro acesso?</span>
-          <span class="faq-item__plus" aria-hidden="true"></span>
-        </summary>
+  <details class="faq-item" open>
+    <summary>
+      <span>O que vou receber ao entrar na Designer Boost VIP?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
 
-        <p>
-          Você começa com todos os conteúdos de I.A disponíveis e o
-          acesso VIP ao grupo da comunidade com feedbacks diários.
-        </p>
-      </details>
+    <p>
+      Você terá acesso aos conteúdos disponíveis sobre inteligência
+      artificial aplicada ao design, fundamentos de design, processo
+      criativo, portfólio e mercado de trabalho, além de participar
+      do grupo exclusivo da comunidade no WhatsApp.
+    </p>
+  </details>
 
-      <details class="faq-item">
-        <summary>
-          <span>Preciso dominar ferramentas de inteligência artificial?</span>
-          <span class="faq-item__plus" aria-hidden="true"></span>
-        </summary>
 
-        <p>
-          O conteúdo inclui uma introdução às plataformas utilizadas,
-          como ChatGPT, Magnific, Gemini e Flow, antes das aplicações práticas.
-        </p>
-      </details>
+  <details class="faq-item">
+    <summary>
+      <span>A comunidade é indicada para iniciantes?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
 
-      <details class="faq-item">
-        <summary>
-          <span>O conteúdo é somente sobre inteligência artificial?</span>
-          <span class="faq-item__plus" aria-hidden="true"></span>
-        </summary>
+    <p>
+      Sim! O conteúdo foi pensado tanto para quem está começando
+      quanto para profissionais que desejam aprimorar suas habilidades,
+      explorar novas ferramentas e ganhar mais autonomia no processo
+      criativo.
+    </p>
+  </details>
 
-        <p>
-          Não. A comunidade também aborda teoria do design,
-          processo criativo, mercado de trabalho, portfólio,
-          redes sociais e posicionamento profissional.
-        </p>
-      </details>
 
-      <details class="faq-item">
-        <summary>
-          <span>Os workshops extras fazem parte da comunidade?</span>
-          <span class="faq-item__plus" aria-hidden="true"></span>
-        </summary>
+  <details class="faq-item">
+    <summary>
+      <span>Preciso ter experiência com inteligência artificial?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
 
-        <p>
-          Não. Esses são conteúdos vendidos separadamente pois se trata de uma
-          manutenção da comunidade.
-        </p>
-      </details>
+    <p>
+      Não. Você conhecerá as principais ferramentas utilizadas
+      durante as aulas, como ChatGPT, Gemini, Magnific e Flow,
+      desde a introdução às plataformas até suas aplicações
+      práticas em projetos de design.
+    </p>
+  </details>
 
-      <details class="faq-item">
-        <summary>
-          <span>Como faço para entrar?</span>
-          <span class="faq-item__plus" aria-hidden="true"></span>
-        </summary>
 
-        <p>
-          Preencha seu nome, e-mail e telefone no formulário da fila
-          de espera. Todos que estiverem nela ganharão 50% de desconto no lançamento.
-        </p>
-      </details>
+  <details class="faq-item">
+    <summary>
+      <span>O que vou aprender a criar na prática?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
 
-        </div>
+    <p>
+      Você aprenderá a criar imagens, elementos gráficos, packshots,
+      modelos realistas, posts, carrosséis e vídeos curtos utilizando
+      inteligência artificial, além de desenvolver projetos que
+      podem fortalecer seu portfólio profissional.
+    </p>
+  </details>
+
+
+  <details class="faq-item">
+    <summary>
+      <span>Como funcionam os feedbacks da comunidade?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
+
+    <p>
+      Dentro do grupo exclusivo no WhatsApp, você poderá compartilhar
+      seus projetos, tirar dúvidas e receber feedbacks diários para
+      identificar pontos de melhoria e evoluir na prática.
+    </p>
+  </details>
+
+
+    <details class="faq-item">
+    <summary>
+      <span>Os workshops extras estão inclusos na comunidade?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
+
+    <p>
+      Sim! Ao entrar na Designer Boost VIP, você também terá
+      acesso aos workshops e conteúdos complementares sobre
+      Photoshop, carreira, processos seletivos e outros temas
+      do mercado criativo, sem nenhum custo adicional.
+    </p>
+  </details>
+
+
+  <details class="faq-item">
+    <summary>
+      <span>Quais são as formas de pagamento?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
+
+    <p>
+      Você pode realizar o pagamento via Pix ou cartão de crédito,
+      com possibilidade de parcelamento em até 10 vezes com acréscimo.
+      Todo o processo de pagamento é realizado pela Kiwify.
+    </p>
+  </details>
+
+
+  <details class="faq-item">
+    <summary>
+      <span>E se eu não gostar do conteúdo?</span>
+      <span class="faq-item__plus" aria-hidden="true"></span>
+    </summary>
+
+    <p>
+      Você conta com uma garantia de 7 dias para conhecer o conteúdo
+      e avaliar se a Designer Boost VIP atende às suas expectativas.
+      Dentro desse período, você poderá solicitar o reembolso.
+    </p>
+  </details>
+
+</div>
   </div>
 
 <!-- FOOTER -->
@@ -1747,14 +1946,6 @@ Entre agora para a lista de espera e receba 50% de desconto no lançamento.
   </div>
 </div>
 
-
-<iframe
-  class="google-sheet-iframe"
-    name="google-sheet-iframe"
-    title="Envio do formulário"
-    aria-hidden="true"
-  ></iframe>
-
   <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js"></script>
 
   <script>
@@ -1775,7 +1966,7 @@ if (!prefersReducedMotion && typeof Lenis !== "undefined") {
     // Mantém a rodinha natural, sem acelerar demais.
     wheelMultiplier: 0.9,
 
-    // Mantém links internos como #waitlist funcionando suavemente.
+    // Mantém links internos como #oferta funcionando suavemente.
     anchors: true,
 
     // Evita conflitos caso apareça algum container rolável interno.
@@ -2226,34 +2417,7 @@ if (unlockDiagram) {
 
 
 
-    const waitlistForm = document.querySelector(".waitlist-form");
-
-    if (waitlistForm) {
-      waitlistForm.addEventListener("submit", () => {
-        const submitButton = waitlistForm.querySelector(".submit-button");
-        const buttonText = waitlistForm.querySelector(".submit-button__text");
-
-        if (!submitButton || !buttonText) return;
-
-        submitButton.classList.remove("is-success");
-        submitButton.classList.add("is-loading");
-        submitButton.disabled = true;
-        buttonText.textContent = "Enviando...";
-
-        setTimeout(() => {
-          submitButton.classList.remove("is-loading");
-          submitButton.classList.add("is-success");
-          buttonText.textContent = "Enviado";
-          waitlistForm.reset();
-
-          setTimeout(() => {
-            submitButton.classList.remove("is-success");
-            submitButton.disabled = false;
-            buttonText.textContent = "Garantir minha vaga";
-          }, 2500);
-        }, 1400);
-      });
-    }
+    const waitlistForm = null;
 
 /* =========================================================
    EXIT INTENT
@@ -2269,7 +2433,9 @@ const exitIntentSecondary =
   document.querySelector("#exitIntentSecondary");
 
 const waitlistSubmitButton =
-  document.querySelector(".submit-button");
+  document.querySelector(
+    ".offer-card .final-cta-button"
+  );
 
 
 let hasEngagedWithWaitlist = false;
@@ -2686,7 +2852,7 @@ if (exitIntentPrimary) {
 
       const waitlist =
         document.querySelector(
-          "#waitlist"
+          "#oferta"
         );
 
 
